@@ -24,3 +24,6 @@ This is a list of all the possible variables for a light, as well as their recom
 | secondarystartx | 0-100 | [ ] | Same as startx, but applied to the secondary pattern.
 | lightid | add or remove | [ ] | You should usually not mess around with these unless you know what you are doing, however chroma maps can select what light ID they want an event to apply to. You can view the set of valid light ID's for each beat saber environment here: https://github.com/Top-Cat/bs-env
 | ringzoom | setlocation, distance, time | [ ] | setlocation is the same as normal setlocation, however it only takes your pitch and yaw. Distance is how much this light will move towards the set pitch and yaw. Time is how long (in milliseconds) moving will take during a zoom event.
+
+# Ring variables
+Coming soon
