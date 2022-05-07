@@ -21,6 +21,6 @@ You can now start configuring this light with ``/light data \<variable> \<value>
 
 To view a list of all variables, what they do, and their recommended value ranges, check out the Light Variables page
 
-### TIP: If you have a light, and you would like a series of similar, or even the exact same lights, you can use /light clone to clone the currently loaded light. The only things that will be different will be its name (random) and location (automatically set to where the command was executed from)
+**TIP: If you have a light, and you would like a series of similar, or even the exact same lights, you can use /light clone to clone the currently loaded light. The only things that will be different will be its name (random) and location (automatically set to where the command was executed from)**
 
 
