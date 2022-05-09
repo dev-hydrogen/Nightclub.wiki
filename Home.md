@@ -23,4 +23,12 @@ To view a list of all variables, what they do, and their recommended value range
 
 **TIP: If you have a light, and you would like a series of similar, or even the exact same lights, you can use /light clone to clone the currently loaded light. The only things that will be different will be its name (random) and location (automatically set to where the command was executed from)**
 
+## Light show set-up
 
+This plugin depends on my other plugin: [Resources](https://github.com/dev-hydrogen/resources) which is used to automatically generate a resource pack from the beat maps you provide.
+
+All you need to do to set up a light show is 
+a) put the beatmap folder inside the /plugins/Nightclub2.0/ folder
+b) rename the beatmap folder to something without spaces such as "songname"
+c) restart the server to regenerate the resource pack
+d) do /beatmap play \<beatmap name>
