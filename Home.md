@@ -25,10 +25,16 @@ To view a list of all variables, what they do, and their recommended value range
 
 ## Light show set-up
 
+Please go to either [BeatSaver](https://beatsaver.com/) or my personal recommendation [Beast Saber](https://bsaber.com/) (which in my opinion has a better search) to pick out beat maps for songs you like, or if you dont find any for your song, you may consider [mapping it yourself](https://bsmg.wiki/mapping/). Please note that the plugin only takes into account lighting for maps, and not any blocks.
+
 This plugin depends on my other plugin: [Resources](https://github.com/dev-hydrogen/resources) which is used to automatically generate a resource pack from the beat maps you provide.
 
 All you need to do to set up a light show is 
+
 a) put the beatmap folder inside the /plugins/Nightclub2.0/ folder
+
 b) rename the beatmap folder to something without spaces such as "songname"
+
 c) restart the server to regenerate the resource pack
+
 d) do /beatmap play \<beatmap name>
