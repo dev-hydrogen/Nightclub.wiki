@@ -2,6 +2,17 @@
 
 Nightclub is a plugin which allows you to create completely customizable light set-ups (called LightUniverses) You can customize anything from the pattern of a Light (Circular motions, "line" motions, or even staying completely still!) or how fast the light moves, and way more, explained in this wiki.
 
+## Config
+After starting the server once with the plugin installed, it will generate a config.yml file in the Nightclub2.0 folder.
+There are two options:
+`
+addTextures: false
+addDebugMarkerShader: true
+`
+If addTextures is set to true it will hide end crystals, ender dragons, squids, guardians, and bubble particles. This option is off by default as it may visually break your server. However if turned on, the lightshow will look prettier with solid colored and more visible beams, as well as hiding some entities.
+
+addDebugMarkerShader is a fairly harmless setting, it adds a shader to the resource pack the plugin generates to allow debug markers to utilize the full color spectrum. This will not break anything, unless your server already has a debug marker shader in a resource pack.
+
 ## Initial set-up
 Once you start your server with the plugin, you can execute ``/lightuniverse build`` to create a brand new LightUniverse. It does *not* matter where you execute this command in the world, the plugin does not save the location of a LightUniverse.
 After executing ``/lightuniverse build`` the plugin will automatically load the universe.
